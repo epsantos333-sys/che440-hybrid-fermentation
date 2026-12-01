@@ -8,7 +8,7 @@ Warm fermentations finish sooner and make more fusel alcohols. Which constant te
 
 ## Data
 
-Published wine fermentation data from Minebois and Querol (Zenodo record 15260916): 216 batch runs, 9 yeast strains, 12, 18 and 25 °C, two starting sugar levels, about 9 samples per run. I use the VIN13 strain. The data files are not stored here. Download `Zenodo_15260916_Complete_DataSet.xlsx` from https://doi.org/10.5281/zenodo.15260916 into `data/` and run notebook 01 to rebuild the tidy table.
+Published wine fermentation data from Minebois and Querol (Zenodo record 15260916): 216 batch runs, 9 yeast strains, 12, 18 and 25 °C, two starting sugar levels, about 9 samples per run. I use the VIN13 strain. The data files are not stored here. Download `Zenodo_15260916_Complete_DataSet.xlsx` from https://doi.org/10.5281/zenodo.15260916 into `data/` and run notebook 01 to rebuild the tidy table. One cell in notebook 01 checks that table against a teammate's version, which is not included, so skip that cell.
 
 ## Notebooks
 
