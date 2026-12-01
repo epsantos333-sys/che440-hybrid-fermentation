@@ -1,0 +1,6 @@
+# raw and derived data are downloaded or rebuilt, not stored here
+data/*.xlsx
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
